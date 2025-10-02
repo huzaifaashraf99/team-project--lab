@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gotcha! 😂</title>
+</head>
+<body style="margin:0; padding:0; height:100vh; display:flex; justify-content:center; align-items:center; background-color:black; animation: flash 0.5s infinite;">
+
+  <img src="C:\Users\240017\Desktop\LAB 3\Screenshot 2025-10-02 044058.png" 
+       alt="Prank Face"
+       style="width:300px; border-radius:50%; border:10px solid yellow; animation: spin 2s linear infinite, shake 0.3s infinite;">
+  
+  <h1 style="position:absolute; top:20px; width:100%; text-align:center; color:white; font-size:40px; font-family:Comic Sans MS; text-shadow:2px 2px 5px red;">
+    🤪 You’ve been pranked! 🤪
+  </h1>
+
+  <style>
+    @keyframes spin {
+      from {transform:rotate(0deg);}
+      to {transform:rotate(360deg);}
+    }
+    @keyframes shake {
+      0% { transform: translate(2px, 2px) rotate(0deg);}
+      25% { transform: translate(-2px, -2px) rotate(-1deg);}
+      50% { transform: translate(2px, -2px) rotate(1deg);}
+      75% { transform: translate(-2px, 2px) rotate(0deg);}
+      100% { transform: translate(2px, 2px) rotate(-1deg);}
+    }
+    @keyframes flash {
+      0% {background-color:black;}
+      25% {background-color:blue;}
+      50% {background-color:green;}
+      75% {background-color:red;}
+      100% {background-color:purple;}
+    }
+  </style>
+
+</body>
+</html>
